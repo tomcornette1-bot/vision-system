@@ -1,0 +1,3 @@
+# Optional OCR engines (the built-in engine needs none of these)
+pytesseract>=0.3.10        # also install the Tesseract program itself
+rapidocr-onnxruntime>=1.3  # deep-learning OCR; needs onnxruntime wheels for your Python version
