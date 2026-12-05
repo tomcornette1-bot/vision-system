@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+*.zip
+selftest_result.txt
